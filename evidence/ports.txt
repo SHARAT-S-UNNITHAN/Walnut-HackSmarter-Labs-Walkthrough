@@ -1,0 +1,18 @@
+# Nmap 7.991 scan initiated Sat Dec 19 20:06:17 2026 as: /usr/lib/nmap/nmap --privileged -Pn -p- -T4 --open -oN evidence/ports.txt 10.0.29.14
+Nmap scan report for 10.0.29.14
+Host is up (0.27s latency).
+Not shown: 65524 closed tcp ports (reset)
+PORT      STATE SERVICE
+22/tcp    open  ssh
+111/tcp   open  rpcbind
+139/tcp   open  netbios-ssn
+389/tcp   open  ldap
+445/tcp   open  microsoft-ds
+2049/tcp  open  nfs
+33085/tcp open  unknown
+35123/tcp open  unknown
+46809/tcp open  unknown
+54721/tcp open  unknown
+55641/tcp open  unknown
+
+# Nmap done at Sat Dec 19 20:07:31 2026 -- 1 IP address (1 host up) scanned in 74.12 seconds

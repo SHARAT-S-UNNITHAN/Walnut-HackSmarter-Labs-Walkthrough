@@ -1,0 +1,39 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+=== grep runScript refs ===
+=== find runScript ===
+/home/automation/scripts/runScript.sh
+/scripts/runScript.sh
+=== exports ===
+# /etc/exports: the access control list for filesystems which may be exported
+#		to NFS clients.  See exports(5).
+#
+# Example for NFSv2 and NFSv3:
+# /srv/homes       hostname1(rw,sync,no_subtree_check) hostname2(ro,sync,no_subtree_check)
+#
+# Example for NFSv4:
+# /srv/nfs4        gss/krb5i(rw,sync,fsid=0,crossmnt,no_subtree_check)
+# /srv/nfs4/homes  gss/krb5i(rw,sync,no_subtree_check)
+#
+
+=== proc exports ===
+# Version 1.1
+# Path Client(Flags) # IPs
+=== cron spool stat ===
+stat: cannot statx '/var/spool/cron/crontabs/root': Permission denied
+  File: /var/spool/cron/crontabs
+  Size: 4096      	Blocks: 8          IO Block: 4096   directory
+Device: 252,0	Inode: 263690      Links: 2
+Access: (1730/drwx-wx--T)  Uid: (    0/    root)   Gid: (  990/ crontab)
+Access: 2026-12-19 14:28:00.710999893 +0000
+Modify: 2024-03-31 00:06:27.000000000 +0000
+Change: 2025-09-18 13:17:54.727648230 +0000
+ Birth: 2025-09-18 13:17:54.578645330 +0000
+=== anacron ===
+ls: cannot access '/etc/anacrontab': No such file or directory
+cat: /etc/anacrontab: No such file or directory
+=== ldap slapd.d readable? ===
+total 16
+drwxr-xr-x 3 openldap openldap 4096 Sep 18  2025 .
+drwxr-xr-x 5 root     root     4096 Aug 30 13:03 ..
+drwxr-x--- 3 openldap openldap 4096 Sep 18  2025 cn=config
+-rw------- 1 openldap openldap  567 Sep 18  2025 cn=config.ldif

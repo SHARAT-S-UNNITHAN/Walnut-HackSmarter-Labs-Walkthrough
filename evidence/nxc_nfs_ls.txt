@@ -1,0 +1,15 @@
+NFS                      10.0.29.14      48693  10.0.29.14       [*] Supported NFS versions: (3, 4) (root escape:True)
+NFS                      10.0.29.14      48693  10.0.29.14       [+] Successful escape on share: /root
+NFS                      10.0.29.14      48693  10.0.29.14       UID        Perms  File Size     File Path
+NFS                      10.0.29.14      48693  10.0.29.14       ---        -----  ---------     ---------
+NFS                      10.0.29.14      48693  10.0.29.14       0          drw-   4.0KB         /root/.
+NFS                      10.0.29.14      48693  10.0.29.14       0          drw-   4.0KB         /root/..
+NFS                      10.0.29.14      48693  10.0.29.14       0          -rw-   130.0B        /root/.bash_history
+NFS                      10.0.29.14      48693  10.0.29.14       0          -rw-   3.0KB         /root/.bashrc
+NFS                      10.0.29.14      48693  10.0.29.14       0          drw-   4.0KB         /root/.cache
+NFS                      10.0.29.14      48693  10.0.29.14       0          -rw-   20.0B         /root/.lesshst
+NFS                      10.0.29.14      48693  10.0.29.14       0          drw-   4.0KB         /root/.local
+NFS                      10.0.29.14      48693  10.0.29.14       0          -rw-   161.0B        /root/.profile
+NFS                      10.0.29.14      48693  10.0.29.14       0          drw-   4.0KB         /root/.ssh
+NFS                      10.0.29.14      48693  10.0.29.14       0          -rw-   10.7KB        /root/.viminfo
+NFS                      10.0.29.14      48693  10.0.29.14       0          -rw-   33.0B         /root/root.txt

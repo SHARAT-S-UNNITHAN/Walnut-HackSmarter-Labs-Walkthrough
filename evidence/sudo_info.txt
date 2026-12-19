@@ -1,0 +1,58 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+=== sudo changelog head ===
+sudo (1.9.15p5-3ubuntu5.24.04.2) noble-security; urgency=medium
+
+  * SECURITY UPDATE: exec_mailer gid issue (LP: #2143042)
+    - debian/patches/lp2143042.patch: set group as well as uid when running
+      the mailer and make a setuid(), setgid() or setgroups() failure fatal
+      in include/sudo_eventlog.h, lib/eventlog/eventlog.c,
+      lib/eventlog/eventlog_conf.c, plugins/sudoers/logging.c,
+      plugins/sudoers/policy.c.
+    - No CVE number
+
+ -- Marc Deslauriers <marc.deslauriers@ubuntu.com>  Mon, 02 Mar 2026 07:56:19 -0500
+
+sudo (1.9.15p5-3ubuntu5.24.04.1) noble-security; urgency=medium
+
+  * SECURITY UPDATE: Local Privilege Escalation via host option
+    - debian/patches/CVE-2025-32462.patch: only allow specifying a host
+      when listing privileges.
+    - CVE-2025-32462
+  * SECURITY UPDATE: Local Privilege Escalation via chroot option
+    - debian/patches/CVE-2025-32463.patch: remove user-selected root
+      directory chroot option.
+    - CVE-2025-32463
+
+ -- Marc Deslauriers <marc.deslauriers@ubuntu.com>  Wed, 25 Jun 2025 08:42:53 -0400
+
+sudo (1.9.15p5-3ubuntu5) noble; urgency=high
+
+  * No change rebuild against libssl3t64.
+
+ -- Julian Andres Klode <juliank@ubuntu.com>  Mon, 08 Apr 2024 16:50:39 +0200
+
+sudo (1.9.15p5-3ubuntu4) noble; urgency=medium
+
+  * No-change rebuild for CVE-2024-3094
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Sun, 31 Mar 2024 17:17:28 +0000
+
+sudo (1.9.15p5-3ubuntu3) noble; urgency=medium
+
+  * Disable an offensive insult (LP: #2058053)
+=== gcc ===
+=== apt policy ===
+sudo:
+  Installed: 1.9.15p5-3ubuntu5.24.04.2
+  Candidate: 1.9.15p5-3ubuntu5.24.04.2
+  Version table:
+ *** 1.9.15p5-3ubuntu5.24.04.2 500
+        500 http://ca.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages
+        500 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages
+        100 /var/lib/dpkg/status
+     1.9.15p5-3ubuntu5 500
+        500 http://ca.archive.ubuntu.com/ubuntu noble/main amd64 Packages
+=== internet test ===
+=== sudo chroot help ===
+sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+sudo: a password is required

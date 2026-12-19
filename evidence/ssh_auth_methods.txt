@@ -1,0 +1,12 @@
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-19 20:13 +0530
+Nmap scan report for 10.0.29.14
+Host is up (0.27s latency).
+
+PORT   STATE SERVICE
+22/tcp open  ssh
+| ssh-auth-methods: 
+|   Supported authentication methods: 
+|     publickey
+|_    password
+
+Nmap done: 1 IP address (1 host up) scanned in 2.60 seconds

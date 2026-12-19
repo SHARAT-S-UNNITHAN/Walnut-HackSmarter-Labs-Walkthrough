@@ -1,0 +1,81 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+=== groups ===
+root:x:0:
+daemon:x:1:
+bin:x:2:
+sys:x:3:
+adm:x:4:syslog
+tty:x:5:
+disk:x:6:
+lp:x:7:
+mail:x:8:
+news:x:9:
+uucp:x:10:
+man:x:12:
+proxy:x:13:
+kmem:x:15:
+dialout:x:20:
+fax:x:21:
+voice:x:22:
+cdrom:x:24:
+floppy:x:25:
+tape:x:26:
+sudo:x:27:
+audio:x:29:
+dip:x:30:
+www-data:x:33:
+backup:x:34:
+operator:x:37:
+list:x:38:
+irc:x:39:
+src:x:40:
+shadow:x:42:
+utmp:x:43:
+video:x:44:
+sasl:x:45:
+plugdev:x:46:
+staff:x:50:
+games:x:60:
+users:x:100:localjob1,localjob2,localjob3,localjob4
+nogroup:x:65534:
+systemd-journal:x:999:
+systemd-network:x:998:
+systemd-timesync:x:997:
+input:x:996:
+sgx:x:995:
+kvm:x:994:
+render:x:993:
+lxd:x:101:
+messagebus:x:102:
+systemd-resolve:x:992:
+_ssh:x:103:
+polkitd:x:991:
+briangeoff:x:1000:
+openldap:x:104:
+automation:x:7789:
+crontab:x:990:
+syslog:x:105:
+uuidd:x:106:
+rdma:x:107:
+tcpdump:x:108:
+localjob1:x:5000:
+localjob2:x:5001:
+localjob3:x:5002:
+localjob4:x:5003:
+sambashare:x:989:
+=== files owned by localjob* ===
+/home/localjob3
+/home/localjob2
+/home/localjob1
+/home/localjob4
+=== files group users ===
+=== localjob home trees (via runScript) ===
+--- localjob4-19.12.2026-14h12.11.log ---
+[sudo] password for localjob4: Sorry, user localjob4 may not run sudo on walnut.
+sudo: a password is required
+--- localjob2-19.12.2026-14h12.11.log ---
+[sudo] password for localjob2: Sorry, user localjob2 may not run sudo on walnut.
+sudo: a password is required
+--- localjob1-19.12.2026-14h12.10.log ---
+[sudo] password for localjob1: Sorry, user localjob1 may not run sudo on walnut.
+sudo: a password is required

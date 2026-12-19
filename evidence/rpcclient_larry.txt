@@ -1,0 +1,4 @@
+Bad SMB2 (sign_algo_id=2) signature for message
+[0000] 00 00 00 00 00 00 00 00   00 00 00 00 00 00 00 00   ........ ........
+[0000] C2 C6 7D D9 FB 3C E5 D3   DB 07 B0 35 9F FF EC 43   ..}..<.. ...5...C
+Cannot connect to server.  Error was NT_STATUS_ACCESS_DENIED

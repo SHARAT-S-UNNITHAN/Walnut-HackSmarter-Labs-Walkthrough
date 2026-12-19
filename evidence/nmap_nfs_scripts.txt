@@ -1,0 +1,10 @@
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-19 20:12 +0530
+Nmap scan report for 10.0.29.14
+Host is up (0.27s latency).
+
+PORT     STATE SERVICE
+111/tcp  open  rpcbind
+|_nfs-showmount: No NFS mounts available
+2049/tcp open  nfs
+
+Nmap done: 1 IP address (1 host up) scanned in 3.21 seconds

@@ -1,0 +1,192 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+=== passwd ===
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+games:x:5:60:games:/usr/games:/usr/sbin/nologin
+man:x:6:12:man:/var/cache/man:/usr/sbin/nologin
+lp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin
+mail:x:8:8:mail:/var/mail:/usr/sbin/nologin
+news:x:9:9:news:/var/spool/news:/usr/sbin/nologin
+uucp:x:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin
+proxy:x:13:13:proxy:/bin:/usr/sbin/nologin
+www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin
+backup:x:34:34:backup:/var/backups:/usr/sbin/nologin
+list:x:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin
+irc:x:39:39:ircd:/run/ircd:/usr/sbin/nologin
+_apt:x:42:65534::/nonexistent:/usr/sbin/nologin
+nobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin
+systemd-network:x:998:998:systemd Network Management:/:/usr/sbin/nologin
+systemd-timesync:x:997:997:systemd Time Synchronization:/:/usr/sbin/nologin
+dhcpcd:x:100:65534:DHCP Client Daemon,,,:/usr/lib/dhcpcd:/bin/false
+messagebus:x:101:102::/nonexistent:/usr/sbin/nologin
+systemd-resolve:x:992:992:systemd Resolver:/:/usr/sbin/nologin
+pollinate:x:102:1::/var/cache/pollinate:/bin/false
+polkitd:x:991:991:User for polkitd:/:/usr/sbin/nologin
+usbmux:x:103:46:usbmux daemon,,,:/var/lib/usbmux:/usr/sbin/nologin
+sshd:x:104:65534::/run/sshd:/usr/sbin/nologin
+openldap:x:105:104:OpenLDAP Server Account,,,:/var/lib/ldap:/bin/false
+_rpc:x:106:65534::/run/rpcbind:/usr/sbin/nologin
+statd:x:107:65534::/var/lib/nfs:/usr/sbin/nologin
+automation:x:7789:7789::/home/automation:/bin/bash
+syslog:x:108:105::/nonexistent:/usr/sbin/nologin
+uuidd:x:109:106::/run/uuidd:/usr/sbin/nologin
+tcpdump:x:110:108::/nonexistent:/usr/sbin/nologin
+localjob1:x:5000:5000:,,,:/home/localjob1:/bin/bash
+localjob2:x:5001:5001:,,,:/home/localjob2:/bin/bash
+localjob3:x:5002:5002:,,,:/home/localjob3:/bin/bash
+localjob4:x:5003:5003:,,,:/home/localjob4:/bin/bash
+=== shadow readable? ===
+-rw-r----- 1 root shadow 1414 Sep 18  2025 /etc/shadow
+=== crontab ===
+# /etc/crontab: system-wide crontab
+# Unlike any other crontab you don't have to run the `crontab'
+# command to install the new version when you edit this file
+# and files in /etc/cron.d. These files also have username fields,
+# that none of the other crontabs do.
+
+SHELL=/bin/sh
+# You can also override PATH, but by default, newer versions inherit it from the environment
+#PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+# Example of job definition:
+# .---------------- minute (0 - 59)
+# |  .------------- hour (0 - 23)
+# |  |  .---------- day of month (1 - 31)
+# |  |  |  .------- month (1 - 12) OR jan,feb,mar,apr ...
+# |  |  |  |  .---- day of week (0 - 6) (Sunday=0 or 7) OR sun,mon,tue,wed,thu,fri,sat
+# |  |  |  |  |
+# *  *  *  *  * user-name command to be executed
+17 *	* * *	root	cd / && run-parts --report /etc/cron.hourly
+25 6	* * *	root	test -x /usr/sbin/anacron || { cd / && run-parts --report /etc/cron.daily; }
+47 6	* * 7	root	test -x /usr/sbin/anacron || { cd / && run-parts --report /etc/cron.weekly; }
+52 6	1 * *	root	test -x /usr/sbin/anacron || { cd / && run-parts --report /etc/cron.monthly; }
+#
+=== spool ===
+ls: cannot open directory '/var/spool/cron/crontabs': Permission denied
+=== systemd units ===
+  UNIT                                                                                      LOAD      ACTIVE   SUB     DESCRIPTION
+  apport-autoreport.service                                                                 loaded    inactive dead    Process error reports when automatic reporting is enabled
+  apport.service                                                                            loaded    active   exited  automatic crash report generation
+  dpkg-db-backup.service                                                                    loaded    inactive dead    Daily dpkg database backup service
+● snapd.autoimport.service                                                                  not-found inactive dead    snapd.autoimport.service
+● ua-auto-attach.service                                                                    not-found inactive dead    ua-auto-attach.service
+  ua-timer.service                                                                          loaded    inactive dead    Ubuntu Pro Timer for running repeated jobs
+  ubuntu-advantage.service                                                                  loaded    inactive dead    Ubuntu Pro Background Auto Attach
+total 116
+drwxr-xr-x 28 root root 4096 Sep 19  2025 .
+drwxr-xr-x  6 root root 4096 Aug 30 13:03 ..
+drwxr-xr-x  2 root root 4096 Feb 16  2025 cloud-config.target.wants
+drwxr-xr-x  2 root root 4096 Feb 16  2025 cloud-final.service.wants
+drwxr-xr-x  2 root root 4096 Feb 16  2025 cloud-init.target.wants
+lrwxrwxrwx  1 root root   48 Feb 16  2025 dbus-org.freedesktop.resolve1.service -> /usr/lib/systemd/system/systemd-resolved.service
+lrwxrwxrwx  1 root root   40 Sep 18  2025 dbus-org.freedesktop.thermald.service -> /usr/lib/systemd/system/thermald.service
+lrwxrwxrwx  1 root root   49 Feb 16  2025 dbus-org.freedesktop.timesync1.service -> /usr/lib/systemd/system/systemd-timesyncd.service
+drwxr-xr-x  2 root root 4096 Feb 16  2025 display-manager.service.wants
+drwxr-xr-x  2 root root 4096 Sep 18  2025 emergency.target.wants
+drwxr-xr-x  2 root root 4096 Feb 16  2025 final.target.wants
+drwxr-xr-x  2 root root 4096 Feb 16  2025 getty.target.wants
+drwxr-xr-x  2 root root 4096 Sep 18  2025 hibernate.target.wants
+drwxr-xr-x  2 root root 4096 Sep 18  2025 hybrid-sleep.target.wants
+lrwxrwxrwx  1 root root   42 Feb 16  2025 iscsi.service -> /usr/lib/systemd/system/open-iscsi.service
+drwxr-xr-x  2 root root 4096 Feb 16  2025 mdmonitor.service.wants
+drwxr-xr-x  2 root root 4096 Sep 19  2025 multi-user.target.wants
+drwxr-xr-x  2 root root 4096 Feb 16  2025 network-online.target.wants
+drwxr-xr-x  2 root root 4096 Sep 18  2025 nfs-client.target.wants
+drwxr-xr-x  2 root root 4096 Sep 18  2025 nfs-mountd.service.requires
+drwxr-xr-x  2 root root 4096 Sep 18  2025 nfs-server.service.requires
+lrwxrwxrwx  1 root root   36 Sep 19  2025 nmb.service -> /usr/lib/systemd/system/nmbd.service
+drwxr-xr-x  2 root root 4096 Feb 16  2025 oem-config.service.wants
+drwxr-xr-x  2 root root 4096 Feb 16  2025 paths.target.wants
+-rw-r--r--  1 root root  256 Sep 18  2025 rc-local.service
+drwxr-xr-x  2 root root 4096 Sep 18  2025 remote-fs.target.wants
+drwxr-xr-x  2 root root 4096 Sep 18  2025 rescue.target.wants
+lrwxrwxrwx  1 root root   43 Sep 19  2025 samba.service -> /usr/lib/systemd/system/samba-ad-dc.service
+drwxr-xr-x  2 root root 4096 Sep 18  2025 sleep.target.wants
+lrwxrwxrwx  1 root root   36 Sep 19  2025 smb.service -> /usr/lib/systemd/system/smbd.service
+drwxr-xr-x  2 root root 4096 Sep 18  2025 sockets.target.wants
+drwxr-xr-x  2 root root 4096 Sep 18  2025 ssh.service.requires
+drwxr-xr-x  2 root root 4096 Sep 18  2025 suspend-then-hibernate.target.wants
+drwxr-xr-x  2 root root 4096 Sep 18  2025 suspend.target.wants
+drwxr-xr-x  2 root root 4096 Feb 16  2025 sysinit.target.wants
+lrwxrwxrwx  1 root root   39 Sep 18  2025 syslog.service -> /usr/lib/systemd/system/rsyslog.service
+drwxr-xr-x  2 root root 4096 Sep 18  2025 timers.target.wants
+=== md5 names ===
+63a9f0ea7bb98050796b649e85481845 root
+1f15fcf5421eecd6ca1b61337c319495 daemon
+c1111bd512b29e821b120b86446026b8 bin
+36bcbb801f5052739af8220c6ea51434 sys
+63ad9d34f3503826e5f649ae6b7ac92c sync
+9cfa7aefcc61936b70aaec6729329eda games
+39c63ddb96a31b9610cd976b896ad4f0 man
+351325a660b25474456af5c9a5606c4e lp
+b83a886a5c437ccd9ac15473fd6f1788 mail
+508c75c8507a2ae5223dfd2faeb98122 news
+45b9cfabd8945aa221eb15c629bbf760 uucp
+431387eb7262e1cfc79b125eb8a67c60 proxy
+d3234487bb1bc80ee9da6915667ce1f2 www-data
+402051f4be0cc3aad33bcf3ac3d6532b backup
+10ae9fc7d453b0dd525d0edf2ede7961 list
+eb15301d463a9ce20497702ac91d1a0e irc
+7dfc39f9bbcf95f64e81dcdca29948d2 _apt
+6e854442cd2a940c9e95941dce4ad598 nobody
+20807f15e34a19eebda4b036ff24de70 systemd-network
+42170384c1d825e07c969dd9366fdc05 systemd-timesync
+e59e4d8492e4041051de6bbf64369f8e dhcpcd
+dab775c6e6aa203324598fefbd1e8baf messagebus
+374144033013838b2b910dc4cb6ff85a systemd-resolve
+6f364d0a393174f00c37b601ae30ec73 pollinate
+d1ebf3cb95f21d098c5bef2a7ea5655d polkitd
+a4430fb68a04a236f1a3ebf82731e2d0 usbmux
+417e33e02a390c5fcd38e7ad18c940f4 sshd
+aecb0136c23cb254652c012ba66e5e57 openldap
+55c3d164ff67a392de585cd6020e6807 _rpc
+e464e29f52c37c9430cd576b90d7fb21 statd
+205d64ff9b580aadbf4829ec41dd4ef0 automation
+098181024c2e968b16b5cf85107c1b7e syslog
+1ee3b20bf74d46fc18c3b8e3bfd86705 uuidd
+a22db6b9984d48fcdf4adcc9ff16c659 tcpdump
+4f378611beed879f4f62a43ac18452a9 localjob1
+af5f60ab1fe78c4a34e37c9cb4cc58b8 localjob2
+b4d2ab0ea77f3306355ac7b2bcfcd614 localjob3
+b410af005ed0c033fd5e89720fdf2d57 localjob4
+=== suid ===
+/usr/sbin/mount.nfs
+/usr/lib/dbus-1.0/dbus-daemon-launch-helper
+/usr/lib/openssh/ssh-keysign
+/usr/lib/polkit-1/polkit-agent-helper-1
+/usr/bin/mount
+/usr/bin/sudo
+/usr/bin/umount
+/usr/bin/chfn
+/usr/bin/chsh
+/usr/bin/su
+/usr/bin/passwd
+/usr/bin/fusermount3
+/usr/bin/newgrp
+/usr/bin/gpasswd
+=== caps ===
+/usr/lib/x86_64-linux-gnu/gstreamer1.0/gstreamer-1.0/gst-ptp-helper cap_net_bind_service,cap_net_admin,cap_sys_nice=ep
+/usr/bin/mtr-packet cap_net_raw=ep
+/usr/bin/ping cap_net_raw=ep
+=== sudoers.d ===
+total 12
+drwxr-xr-x   2 root root 4096 Aug 30 13:03 .
+drwxr-xr-x 102 root root 4096 Aug 30 13:04 ..
+-r--r-----   1 root root 1068 Jan 29  2024 README
+=== writable interesting ===
+/etc/systemd/system-generators/systemd-gpt-auto-generator
+/var/lock
+/var/crash
+/var/tmp
+=== home dirs ===
+total 28
+drwxr-xr-x  7 root       root       4096 Sep 18  2025 .
+drwxr-xr-x 24 root       root       4096 Sep 18  2025 ..
+drwxr-x---  6 automation automation 4096 Sep 18  2025 automation
+drwxr-x---  2 localjob1  localjob1  4096 Sep 18  2025 localjob1
+drwxr-x---  2 localjob2  localjob2  4096 Feb 17  2026 localjob2
+drwxr-x---  2 localjob3  localjob3  4096 Sep 19  2025 localjob3
+drwxr-x---  2 localjob4  localjob4  4096 Feb 17  2026 localjob4

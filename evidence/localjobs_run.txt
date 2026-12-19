@@ -1,0 +1,47 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+Password: Password: Password: su: Authentication failure
+Password: === logs ===
+total 20
+-rw-rw-r-- 1 automation automation 602 Dec 19 14:45 localjob4-19.12.2026-14h12.45.log
+-rw-rw-r-- 1 automation automation   0 Dec 19 14:45 localjob3-19.12.2026-14h12.44.log
+-rw-rw-r-- 1 automation automation 602 Dec 19 14:45 localjob2-19.12.2026-14h12.44.log
+-rw-rw-r-- 1 automation automation 602 Dec 19 14:45 localjob1-19.12.2026-14h12.44.log
+-rw-rw-r-- 1 automation automation  10 Sep 19  2025 localjob1-19.09.2025-15h09.19.log
+-rw-rw-r-- 1 automation automation   0 Sep 19  2025 localjob3-19.09.2025-14h09.27.log
+-rw-rw-r-- 1 automation automation  10 Sep 19  2025 localjob1-19.09.2025-14h09.21.log
+-rw-rw-r-- 1 automation automation   0 Sep 19  2025 localjob1-19.09.2025-14h09.06.log
+=== newest contents ===
+--- localjob4-19.12.2026-14h12.45.log ---
+uid=5003(localjob4) gid=5003(localjob4) groups=5003(localjob4),100(users)
+sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+sudo: a password is required
+total 20
+drwxr-x--- 2 localjob4 localjob4 4096 Feb 17  2026 .
+drwxr-xr-x 7 root      root      4096 Sep 18  2025 ..
+-rw-r--r-- 1 root      root         0 Feb 17  2026 .bash_history
+-rw-r--r-- 1 localjob4 localjob4  220 Sep 18  2025 .bash_logout
+-rw-r--r-- 1 localjob4 localjob4 3771 Sep 18  2025 .bashrc
+-rw-r--r-- 1 localjob4 localjob4  807 Sep 18  2025 .profile
+--- localjob3-19.12.2026-14h12.44.log ---
+--- localjob2-19.12.2026-14h12.44.log ---
+uid=5001(localjob2) gid=5001(localjob2) groups=5001(localjob2),100(users)
+sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+sudo: a password is required
+total 20
+drwxr-x--- 2 localjob2 localjob2 4096 Feb 17  2026 .
+drwxr-xr-x 7 root      root      4096 Sep 18  2025 ..
+-rw-r--r-- 1 root      root         0 Feb 17  2026 .bash_history
+-rw-r--r-- 1 localjob2 localjob2  220 Sep 18  2025 .bash_logout
+-rw-r--r-- 1 localjob2 localjob2 3771 Sep 18  2025 .bashrc
+-rw-r--r-- 1 localjob2 localjob2  807 Sep 18  2025 .profile
+--- localjob1-19.12.2026-14h12.44.log ---
+uid=5000(localjob1) gid=5000(localjob1) groups=5000(localjob1),100(users)
+sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+sudo: a password is required
+total 20
+drwxr-x--- 2 localjob1 localjob1 4096 Sep 18  2025 .
+drwxr-xr-x 7 root      root      4096 Sep 18  2025 ..
+-rw------- 1 localjob1 localjob1    0 Feb 17  2026 .bash_history
+-rw-r--r-- 1 localjob1 localjob1  220 Sep 18  2025 .bash_logout
+-rw-r--r-- 1 localjob1 localjob1 3771 Sep 18  2025 .bashrc
+-rw-r--r-- 1 localjob1 localjob1  807 Sep 18  2025 .profile

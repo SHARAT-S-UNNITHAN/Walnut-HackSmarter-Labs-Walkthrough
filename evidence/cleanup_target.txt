@@ -1,0 +1,39 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+=== before cleanup ===
+total 12
+drwx------ 2 root root 4096 Sep 18  2025 .
+drwx------ 5 root root 4096 Aug 30 12:53 ..
+-rw------- 1 root root   99 Dec 19 14:58 authorized_keys
+
+/root *(rw,sync,no_root_squash,no_subtree_check)
+=== after cleanup ===
+total 8
+drwx------ 2 root root 4096 Sep 18  2025 .
+drwx------ 5 root root 4096 Aug 30 12:53 ..
+-rw------- 1 root root    0 Dec 19 14:58 authorized_keys
+# /srv/nfs4        gss/krb5i(rw,sync,fsid=0,crossmnt,no_subtree_check)
+# /srv/nfs4/homes  gss/krb5i(rw,sync,no_subtree_check)
+#
+
+/home/automation/.hidden:
+total 24
+drwx------ 2 automation automation 4096 Sep 18  2025 .
+drwxr-x--- 6 automation automation 4096 Dec 19 14:51 ..
+-rw------- 1 automation automation   21 Sep 18  2025 4f378611beed879f4f62a43ac18452a9
+-rw------- 1 automation automation   21 Sep 18  2025 af5f60ab1fe78c4a34e37c9cb4cc58b8
+-rw------- 1 automation automation   21 Sep 18  2025 b410af005ed0c033fd5e89720fdf2d57
+-rw------- 1 automation automation    0 Dec 19 14:58 b4d2ab0ea77f3306355ac7b2bcfcd614
+-rw------- 1 automation automation   21 Sep 18  2025 b4d2ab0ea77f3306355ac7b2bcfcd614.bak
+
+/home/automation/scripts:
+total 16
+drwxrwxr-x 3 automation automation 4096 Dec 19 14:58 .
+drwxr-x--- 6 automation automation 4096 Dec 19 14:51 ..
+drwxrwxr-x 2 automation automation 4096 Dec 19 14:58 logs
+-rwxrwxrwx 1 automation automation  226 Dec 19 14:55 runScript.sh
+
+/scripts:
+total 12
+drwxr-xr-x  2 automation automation 4096 Sep 18  2025 .
+drwxr-xr-x 24 root       root       4096 Sep 18  2025 ..
+-rwxr-xr-x  1 automation automation   18 Dec 19 14:55 runScript.sh

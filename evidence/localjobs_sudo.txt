@@ -1,0 +1,45 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+Password: Password: Password: --- localjob4-19.12.2026-14h12.11.log ---
+[sudo] password for localjob4: Sorry, user localjob4 may not run sudo on walnut.
+sudo: a password is required
+--- localjob2-19.12.2026-14h12.11.log ---
+[sudo] password for localjob2: Sorry, user localjob2 may not run sudo on walnut.
+sudo: a password is required
+--- localjob1-19.12.2026-14h12.10.log ---
+[sudo] password for localjob1: Sorry, user localjob1 may not run sudo on walnut.
+sudo: a password is required
+=== full ps ===
+UID          PID    PPID  C STIME TTY          TIME CMD
+root           1       0  0 14:27 ?        00:00:01 /sbin/init
+root         285       1  0 14:27 ?        00:00:00 /usr/lib/systemd/systemd-journald
+root         339       1  0 14:27 ?        00:00:00 /sbin/multipathd -d -s
+root         359       1  0 14:27 ?        00:00:00 /usr/lib/systemd/systemd-udevd
+systemd+     457       1  0 14:27 ?        00:00:00 /usr/lib/systemd/systemd-networkd
+_rpc         464       1  0 14:27 ?        00:00:00 /sbin/rpcbind -f -w
+systemd+     468       1  0 14:27 ?        00:00:00 /usr/lib/systemd/systemd-resolved
+systemd+     471       1  0 14:27 ?        00:00:00 /usr/lib/systemd/systemd-timesyncd
+root         496       1  0 14:27 ?        00:00:00 /usr/sbin/blkmapd
+root         499       1  0 14:27 ?        00:00:00 /usr/sbin/nfsdcld
+message+     509       1  0 14:27 ?        00:00:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         513       1  0 14:27 ?        00:00:00 /usr/sbin/fsidd
+root         527       1  0 14:27 ?        00:00:00 /usr/lib/systemd/systemd-logind
+syslog       550       1  0 14:27 ?        00:00:00 /usr/sbin/rsyslogd -n -iNONE
+root         560       1  0 14:27 ?        00:00:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+polkitd      601       1  0 14:27 ?        00:00:00 /usr/lib/polkit-1/polkitd --no-debug
+root         641       1  0 14:28 ?        00:00:00 /usr/sbin/rpc.idmapd
+root         644       1  0 14:28 ?        00:00:00 /usr/sbin/cron -f -P
+root         646       1  0 14:28 ?        00:00:00 /usr/sbin/rpc.mountd
+statd        651       1  0 14:28 ?        00:00:00 /usr/sbin/rpc.statd
+root         668       1  0 14:28 ttyS0    00:00:00 /sbin/agetty -o -p -- \u --keep-baud 115200,57600,38400,9600 - vt220
+root         677       1  0 14:28 tty1     00:00:00 /sbin/agetty -o -p -- \u --noclear - linux
+root         688       1  0 14:28 ?        00:00:00 /usr/sbin/nmbd --foreground --no-process-group
+openldap     691       1  0 14:28 ?        00:00:00 /usr/sbin/slapd -h ldap:/// ldapi:/// -g openldap -u openldap -F /etc/ldap/slapd.d
+root         701       1  0 14:28 ?        00:00:00 /usr/sbin/smbd --foreground --no-process-group
+root         705     701  0 14:28 ?        00:00:00  \_ smbd: notifyd .
+root         706     701  0 14:28 ?        00:00:00  \_ smbd: cleanupd 
+automat+    1578    1542  0 14:46 ?        00:00:00      \_ sshd: automation@notty
+automat+    1547       1  8 14:46 ?        00:00:00 /usr/lib/systemd/systemd --user
+automat+    1548    1547  0 14:46 ?        00:00:00  \_ (sd-pam)
+=== atjobs ===
+ls: cannot access '/var/spool/cron/atjobs': No such file or directory
+ls: cannot access '/var/spool/at': No such file or directory

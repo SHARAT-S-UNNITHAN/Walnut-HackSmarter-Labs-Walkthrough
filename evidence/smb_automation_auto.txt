@@ -1,0 +1,47 @@
+  .                                   D        0  Fri Sep 19 01:58:59 2025
+  ..                                  D        0  Fri Sep 19 01:58:59 2025
+  .bash_history                       H       10  Sun Aug 30 18:34:58 2026
+  scripts                             D        0  Fri Sep 19 01:58:59 2025
+  .ssh                               DH        0  Fri Sep 19 19:09:26 2025
+  .hidden                            DH        0  Fri Sep 19 00:52:44 2025
+  .cache                             DH        0  Thu Sep 18 19:08:52 2025
+  .lesshst                            H       20  Fri Sep 19 00:54:25 2025
+  user.txt                            N       33  Sun Aug 30 18:23:47 2026
+  .viminfo                            H    11817  Fri Sep 19 01:58:59 2025
+
+\scripts
+  .                                   D        0  Fri Sep 19 01:58:59 2025
+  ..                                  D        0  Fri Sep 19 01:58:59 2025
+  runScript.sh                        N      226  Fri Sep 19 01:58:59 2025
+  logs                                D        0  Fri Sep 19 20:38:19 2025
+
+\.ssh
+  .                                   D        0  Fri Sep 19 19:09:26 2025
+  ..                                  D        0  Fri Sep 19 01:58:59 2025
+  id_rsa.pub                          N      576  Thu Sep 18 18:42:15 2025
+  id_rsa                              N     2610  Thu Sep 18 18:42:15 2025
+  authorized_keys                     N      576  Fri Sep 19 19:09:26 2025
+
+\.hidden
+  .                                   D        0  Fri Sep 19 00:52:44 2025
+  ..                                  D        0  Fri Sep 19 01:58:59 2025
+  b410af005ed0c033fd5e89720fdf2d57      N       21  Fri Sep 19 00:52:44 2025
+  b4d2ab0ea77f3306355ac7b2bcfcd614      N        0  Fri Sep 19 00:51:40 2025
+  af5f60ab1fe78c4a34e37c9cb4cc58b8      N       21  Fri Sep 19 00:51:09 2025
+  4f378611beed879f4f62a43ac18452a9      N       21  Fri Sep 19 00:50:24 2025
+  b4d2ab0ea77f3306355ac7b2bcfcd614.bak      N       21  Fri Sep 19 00:52:01 2025
+
+\.cache
+  .                                   D        0  Thu Sep 18 19:08:52 2025
+  ..                                  D        0  Fri Sep 19 01:58:59 2025
+  motd.legal-displayed                N        0  Thu Sep 18 19:08:52 2025
+
+\scripts\logs
+  .                                   D        0  Fri Sep 19 20:38:19 2025
+  ..                                  D        0  Fri Sep 19 01:58:59 2025
+  localjob1-19.09.2025-14h09.06.log      N        0  Fri Sep 19 20:14:06 2025
+  localjob1-19.09.2025-15h09.19.log      N       10  Fri Sep 19 20:38:19 2025
+  localjob1-19.09.2025-14h09.21.log      N       10  Fri Sep 19 20:14:21 2025
+  localjob3-19.09.2025-14h09.27.log      N        0  Fri Sep 19 20:16:27 2025
+
+		8408452 blocks of size 1024. 2716568 blocks available

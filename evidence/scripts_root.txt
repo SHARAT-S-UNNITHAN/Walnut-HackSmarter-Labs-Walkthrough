@@ -1,0 +1,58 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+/scripts:
+total 12
+drwxr-xr-x  2 automation automation 4096 Sep 18  2025 .
+drwxr-xr-x 24 root       root       4096 Sep 18  2025 ..
+-rwxr-xr-x  1 automation automation   18 Sep 18  2025 runScript.sh
+=== content ===
+#!/bin/bash
+
+bash
+=== stat ===
+  File: /scripts
+  Size: 4096      	Blocks: 8          IO Block: 4096   directory
+Device: 252,0	Inode: 40961       Links: 2
+Access: (0755/drwxr-xr-x)  Uid: ( 7789/automation)   Gid: ( 7789/automation)
+Access: 2026-12-19 14:44:59.990979018 +0000
+Modify: 2025-09-18 17:51:15.379822822 +0000
+Change: 2025-09-18 17:51:45.801071223 +0000
+ Birth: 2025-09-18 17:51:03.820727450 +0000
+  File: /scripts/runScript.sh
+  Size: 18        	Blocks: 8          IO Block: 4096   regular file
+Device: 252,0	Inode: 7149        Links: 1
+Access: (0755/-rwxr-xr-x)  Uid: ( 7789/automation)   Gid: ( 7789/automation)
+Access: 2026-12-19 14:47:41.613975709 +0000
+Modify: 2025-09-18 17:51:15.379822822 +0000
+Change: 2025-09-18 17:51:45.801071223 +0000
+ Birth: 2025-09-18 17:51:15.379822822 +0000
+=== ls -la / ===
+total 1613920
+drwxr-xr-x  24 root       root             4096 Sep 18  2025 .
+drwxr-xr-x  24 root       root             4096 Sep 18  2025 ..
+lrwxrwxrwx   1 root       root                7 Apr 22  2024 bin -> usr/bin
+drwxr-xr-x   2 root       root             4096 Feb 26  2024 bin.usr-is-merged
+drwxr-xr-x   4 root       root             4096 Aug 30 13:04 boot
+dr-xr-xr-x   2 root       root             4096 Feb 16  2025 cdrom
+drwxr-xr-x  17 root       root             3940 Dec 19 14:27 dev
+drwxr-xr-x 102 root       root             4096 Aug 30 13:04 etc
+drwxr-xr-x   7 root       root             4096 Sep 18  2025 home
+lrwxrwxrwx   1 root       root                7 Apr 22  2024 lib -> usr/lib
+drwxr-xr-x   2 root       root             4096 Feb 26  2024 lib.usr-is-merged
+lrwxrwxrwx   1 root       root                9 Apr 22  2024 lib64 -> usr/lib64
+drwx------   2 root       root            16384 Sep 18  2025 lost+found
+drwxr-xr-x   2 root       root             4096 Feb 16  2025 media
+drwxr-xr-x   2 root       root             4096 Feb 16  2025 mnt
+drwxr-xr-x   2 root       root             4096 Feb 16  2025 opt
+dr-xr-xr-x 189 root       root                0 Dec 19 14:27 proc
+drwx------   5 root       root             4096 Aug 30 12:53 root
+drwxr-xr-x  27 root       root              940 Dec 19 14:47 run
+lrwxrwxrwx   1 root       root                8 Apr 22  2024 sbin -> usr/sbin
+drwxr-xr-x   2 root       root             4096 Aug 22  2024 sbin.usr-is-merged
+drwxr-xr-x   2 automation automation       4096 Sep 18  2025 scripts
+drwxr-xr-x   2 root       root             4096 Sep 18  2025 snap
+drwxr-xr-x   2 root       root             4096 Feb 16  2025 srv
+-rw-------   1 root       root       1652555776 Sep 18  2025 swap.img
+dr-xr-xr-x  13 root       root                0 Dec 19 14:27 sys
+drwxrwxrwt  10 root       root             4096 Dec 19 14:28 tmp
+drwxr-xr-x  12 root       root             4096 Feb 16  2025 usr
+drwxr-xr-x  12 root       root             4096 Sep 18  2025 var

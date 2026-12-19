@@ -1,0 +1,98 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+=== nsswitch ===
+# /etc/nsswitch.conf
+#
+# Example configuration of GNU Name Service Switch functionality.
+# If you have the `glibc-doc-reference' and `info' packages installed, try:
+# `info libc "Name Service Switch"' for information about this file.
+
+passwd:         files systemd
+group:          files systemd
+shadow:         files systemd
+gshadow:        files systemd
+
+hosts:          files dns
+networks:       files
+
+protocols:      db files
+services:       db files
+ethers:         db files
+rpc:            db files
+
+netgroup:       nis
+=== getent ===
+automation:x:7789:7789::/home/automation:/bin/bash
+localjob1:x:5000:5000:,,,:/home/localjob1:/bin/bash
+=== ldap conf ===
+total 24
+drwxr-xr-x   5 root     root     4096 Aug 30 13:03 .
+drwxr-xr-x 102 root     root     4096 Aug 30 13:04 ..
+-rw-r--r--   1 root     root      292 Sep 18  2025 ldap.conf
+drwxr-xr-x   2 root     root     4096 Dec  9  2024 sasl2
+drwxr-xr-x   2 root     root     4096 Aug 30 13:03 schema
+drwxr-xr-x   3 openldap openldap 4096 Sep 18  2025 slapd.d
+=== pam ===
+total 96
+drwxr-xr-x   2 root root 4096 Aug 30 13:03 .
+drwxr-xr-x 102 root root 4096 Aug 30 13:04 ..
+-rw-r--r--   1 root root  384 Feb 22  2024 chfn
+-rw-r--r--   1 root root   92 Feb 22  2024 chpasswd
+-rw-r--r--   1 root root  581 Feb 22  2024 chsh
+-rw-r--r--   1 root root 1208 Aug 30 13:03 common-account
+-rw-r--r--   1 root root 1242 Aug 30 13:03 common-auth
+-rw-r--r--   1 root root 1620 Aug 30 13:03 common-password
+-rw-r--r--   1 root root 1427 Aug 30 13:03 common-session
+-rw-r--r--   1 root root 1435 Aug 30 13:03 common-session-noninteractive
+-rw-r--r--   1 root root  606 Feb 27  2024 cron
+-rw-r--r--   1 root root 4118 Apr  9  2024 login
+-rw-r--r--   1 root root   92 Feb 22  2024 newusers
+-rw-r--r--   1 root root  520 Oct 13  2022 other
+-rw-r--r--   1 root root   92 Feb 22  2024 passwd
+-rw-r--r--   1 root root  143 Mar  3  2024 runuser
+-rw-r--r--   1 root root  138 Mar  3  2024 runuser-l
+-rw-r--r--   1 root root   84 Jul 21  2025 samba
+-rw-r--r--   1 root root 2133 Aug 26  2025 sshd
+-rw-r--r--   1 root root 2259 Mar  3  2024 su
+-rw-r--r--   1 root root  137 Mar  3  2024 su-l
+-rw-r--r--   1 root root  330 Jan 29  2024 sudo
+-rw-r--r--   1 root root  315 Jan 29  2024 sudo-i
+@include common-auth
+account    required     pam_nologin.so
+@include common-account
+session [success=ok ignore=ignore module_unknown=ignore default=bad]        pam_selinux.so close
+session    required     pam_loginuid.so
+session    optional     pam_keyinit.so force revoke
+@include common-session
+session    optional     pam_motd.so  motd=/run/motd.dynamic
+session    optional     pam_motd.so noupdate
+session    optional     pam_mail.so standard noenv # [1]
+session    required     pam_limits.so
+session    required     pam_env.so # [1]
+session    required     pam_env.so user_readenv=1 envfile=/etc/default/locale
+session [success=ok ignore=ignore module_unknown=ignore default=bad]        pam_selinux.so open
+@include common-password
+=== sshd config ===
+Include /etc/ssh/sshd_config.d/*.conf
+PubkeyAuthentication yes
+KbdInteractiveAuthentication no
+UsePAM yes
+X11Forwarding yes
+PrintMotd no
+AcceptEnv LANG LC_*
+Subsystem	sftp	/usr/lib/openssh/sftp-server
+DenyUsers localjob1 localjob2 localjob3 localjob4
+Match User automation
+    PasswordAuthentication no
+    ChallengeResponseAuthentication no
+    AuthenticationMethods "publickey"
+=== profile.d ===
+total 36
+drwxr-xr-x   2 root root 4096 Aug 30 13:04 .
+drwxr-xr-x 102 root root 4096 Aug 30 13:04 ..
+-rw-r--r--   1 root root   96 Apr 22  2024 01-locale-fix.sh
+-rwxr-xr-x   1 root root 3396 Dec  2  2024 Z99-cloud-locale-test.sh
+-rwxr-xr-x   1 root root  841 Dec  2  2024 Z99-cloudinit-warnings.sh
+-rw-r--r--   1 root root  835 Oct 11  2024 apps-bin-path.sh
+-rw-r--r--   1 root root  726 Sep 18  2023 bash_completion.sh
+-rw-r--r--   1 root root 1107 Mar 31  2024 gawk.csh
+-rw-r--r--   1 root root  757 Mar 31  2024 gawk.sh

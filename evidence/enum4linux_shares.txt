@@ -1,0 +1,55 @@
+Starting enum4linux v0.9.1 ( http://labs.portcullis.co.uk/application/enum4linux/ ) on Sat Dec 19 20:11:21 2026
+
+[34m =========================================( [0m[32mTarget Information[0m[34m )=========================================
+
+[0mTarget ........... 10.0.29.14
+RID Range ........ 500-550,1000-1050
+Username ......... ''
+Password ......... ''
+Known Usernames .. administrator, guest, krbtgt, domain admins, root, bin, none
+
+
+[34m =============================( [0m[32mEnumerating Workgroup/Domain on 10.0.29.14[0m[34m )=============================
+
+[0m[33m
+[+] [0m[32mGot domain/workgroup name: WORKGROUP
+
+[0m
+[34m ====================================( [0m[32mSession Check on 10.0.29.14[0m[34m )====================================
+
+[0m[33m
+[+] [0m[32mServer 10.0.29.14 allows sessions using username '', password ''
+
+[0m
+[34m =================================( [0m[32mGetting domain SID for 10.0.29.14[0m[34m )=================================
+
+[0mDomain Name: WORKGROUP
+Domain Sid: (NULL SID)
+[33m
+[+] [0m[32mCan't determine if host is part of domain or part of a workgroup
+
+[0m
+[34m ==================================( [0m[32mShare Enumeration on 10.0.29.14[0m[34m )==================================
+
+[0msmbXcli_negprot_smb1_done: No compatible protocol selected by server.
+
+	Sharename       Type      Comment
+	---------       ----      -------
+	print$          Disk      Printer Drivers
+	automation      Disk      automation share
+	IPC$            IPC       IPC Service (walnut server (Samba, Ubuntu))
+Reconnecting with SMB1 for workgroup listing.
+Protocol negotiation to server 10.0.29.14 (for a protocol between LANMAN1 and NT1) failed: NT_STATUS_INVALID_NETWORK_RESPONSE
+Unable to connect with SMB1 -- no workgroup available
+[33m
+[+] [0m[32mAttempting to map shares on 10.0.29.14
+
+[0m//10.0.29.14/print$	[35mMapping: [0mDENIED[35m Listing: [0mN/A[35m Writing: [0mN/A
+//10.0.29.14/automation	[35mMapping: [0mDENIED[35m Listing: [0mN/A[35m Writing: [0mN/A
+[33m
+[E] [0m[31mCan't understand response:
+
+[0mNT_STATUS_CONNECTION_REFUSED listing \*
+//10.0.29.14/IPC$	[35mMapping: [0mN/A[35m Listing: [0mN/A[35m Writing: [0mN/A
+enum4linux complete on Sat Dec 19 20:11:39 2026
+

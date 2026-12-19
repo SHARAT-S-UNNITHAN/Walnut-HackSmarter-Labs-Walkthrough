@@ -1,0 +1,7 @@
+PING 10.0.29.14 (10.0.29.14) 56(84) bytes of data.
+64 bytes from 10.0.29.14: icmp_seq=1 ttl=62 time=271 ms
+64 bytes from 10.0.29.14: icmp_seq=2 ttl=62 time=271 ms
+
+--- 10.0.29.14 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 270.745/270.860/270.976/0.115 ms

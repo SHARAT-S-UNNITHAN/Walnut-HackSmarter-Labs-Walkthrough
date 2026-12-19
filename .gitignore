@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# private keys are kept out of the public repo
+id_rsa
+automation_id_rsa
+*.pem

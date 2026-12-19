@@ -1,0 +1,109 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+=== lesshst ===
+.less-history-file:
+=== enabled unit files (non-standard) ===
+blk-availability.service             enabled enabled
+fsidd.service                        enabled enabled
+gpu-manager.service                  enabled enabled
+lvm2-monitor.service                 enabled enabled
+multipathd.service                   enabled enabled
+rc-local.service                     enabled enabled
+rsyslog.service                      enabled enabled
+setvtrgb.service                     enabled enabled
+ubuntu-advantage.service             enabled enabled
+dm-event.socket                      enabled enabled
+iscsid.socket                        enabled enabled
+lvm2-lvmpolld.socket                 enabled enabled
+lxd-installer.socket                 enabled enabled
+multipathd.socket                    enabled enabled
+dpkg-db-backup.timer                 enabled enabled
+fstrim.timer                         enabled enabled
+logrotate.timer                      enabled enabled
+man-db.timer                         enabled enabled
+mdcheck_continue.timer               enabled enabled
+mdcheck_start.timer                  enabled enabled
+mdmonitor-oneshot.timer              enabled enabled
+motd-news.timer                      enabled enabled
+
+68 unit files listed.
+=== all custom unit files ===
+/etc/systemd/system/hibernate.target.wants/grub-common.service
+/etc/systemd/system/rc-local.service
+/etc/systemd/system/nmb.service
+/etc/systemd/system/suspend-then-hibernate.target.wants/grub-common.service
+/etc/systemd/system/rescue.target.wants/grub-initrd-fallback.service
+/etc/systemd/system/syslog.service
+/etc/systemd/system/samba.service
+/etc/systemd/system/hybrid-sleep.target.wants/grub-common.service
+/etc/systemd/system/nfs-server.service.requires/fsidd.service
+/etc/systemd/system/sleep.target.wants/grub-initrd-fallback.service
+/etc/systemd/system/suspend.target.wants/grub-common.service
+/etc/systemd/system/nfs-mountd.service.requires/fsidd.service
+/etc/systemd/system/smb.service
+/etc/systemd/system/emergency.target.wants/grub-initrd-fallback.service
+/etc/systemd/system/dbus-org.freedesktop.thermald.service
+/etc/systemd/system/nfs-client.target.wants/nfs-blkmap.service
+/etc/systemd/system/multi-user.target.wants/rc-local.service
+/etc/systemd/system/multi-user.target.wants/ubuntu-advantage.service
+/etc/systemd/system/multi-user.target.wants/cron.service
+/etc/systemd/system/multi-user.target.wants/smbd.service
+/etc/systemd/system/multi-user.target.wants/nmbd.service
+/etc/systemd/system/multi-user.target.wants/rpcbind.service
+/etc/systemd/system/multi-user.target.wants/thermald.service
+/etc/systemd/system/multi-user.target.wants/rsyslog.service
+/etc/systemd/system/multi-user.target.wants/ua-reboot-cmds.service
+/etc/systemd/system/multi-user.target.wants/grub-initrd-fallback.service
+/etc/systemd/system/multi-user.target.wants/dmesg.service
+/etc/systemd/system/multi-user.target.wants/ufw.service
+/etc/systemd/system/multi-user.target.wants/samba-ad-dc.service
+/etc/systemd/system/multi-user.target.wants/nfs-server.service
+=== all timers ===
+NEXT                            LEFT LAST                           PASSED UNIT                         ACTIVATES
+Sat 2026-12-19 15:10:26 UTC    18min Sun 2026-08-30 13:03:24 UTC         - fstrim.timer                 fstrim.service
+Sat 2026-12-19 16:20:01 UTC 1h 28min Sun 2026-08-30 13:03:22 UTC         - motd-news.timer              motd-news.service
+Sat 2026-12-19 20:43:09 UTC 5h 51min Thu 2025-09-18 12:29:38 UTC         - apt-daily.timer              apt-daily.service
+Sun 2026-12-20 00:00:00 UTC       9h Sat 2026-12-19 14:27:58 UTC 23min ago dpkg-db-backup.timer         dpkg-db-backup.service
+Sun 2026-12-20 00:00:00 UTC       9h Sat 2026-12-19 14:27:58 UTC 23min ago logrotate.timer              logrotate.service
+Sun 2026-12-20 00:50:27 UTC       9h Thu 2025-09-18 13:18:11 UTC         - man-db.timer                 man-db.service
+Sun 2026-12-20 03:10:06 UTC      12h Sat 2026-12-19 14:28:51 UTC 22min ago e2scrub_all.timer            e2scrub_all.service
+Sun 2026-12-20 06:13:18 UTC      15h Sat 2026-12-19 14:41:27 UTC 10min ago apt-daily-upgrade.timer      apt-daily-upgrade.service
+Sun 2026-12-20 14:43:06 UTC      23h Sat 2026-12-19 14:43:06 UTC  8min ago systemd-tmpfiles-clean.timer systemd-tmpfiles-clean.service
+-                                  - -                                   - apport-autoreport.timer      apport-autoreport.service
+-                                  - -                                   - snapd.snap-repair.timer      -
+-                                  - -                                   - ua-timer.timer               ua-timer.service
+
+12 timers listed.
+=== custom files Sep 2025 ===
+/etc/apt/sources.list.d/ubuntu.sources
+/etc/apt/sources.list
+/etc/mdadm/mdadm.conf
+/etc/shadow
+/etc/group
+/etc/subgid
+/etc/fstab.orig
+/etc/subgid-
+/etc/hosts
+/etc/hosts.deny
+/etc/group-
+/etc/exports
+/etc/xml/xml-core.xml
+/etc/xml/xml-core.xml.old
+/etc/ufw/user6.rules
+/etc/ufw/ufw.conf
+/etc/ufw/after.init
+/etc/ufw/before.init
+/etc/ufw/user.rules
+/etc/pollinate/add-user-agent
+/etc/hosts.allow
+/etc/shadow-
+/etc/passwd-
+/etc/subuid
+/etc/passwd
+/etc/shells
+/etc/machine-id
+/etc/hostname
+/etc/gshadow-
+/etc/sudoers
+/etc/udev/rules.d/ubuntu--vg-ubuntu--lv.rules
+/etc/subuid-
+/etc/gshadow

@@ -1,0 +1,26 @@
+Walnut (10.0.29.14 / HackSmarter Labs) - Answer Key
+====================================================
+
+Q: What is the user flag?
+A: c3dcdda3950b1eca68477ce65da82392
+Source: /home/automation/user.txt on the target, retrieved from SMB share
+        //10.0.29.14/automation as user automation (also readable over SSH as
+        automation).
+
+Q: What is the root flag?
+A: f42a447b64f431b99d7fe59f65f71bc7
+Source: /root/root.txt on the target, retrieved through the NFS export /root
+        added with no_root_squash (evidence/root.txt, evidence/nxc_nfs_get_root.txt)
+        and confirmed again via root SSH (evidence/root_ssh_login.txt).
+
+Attack chain summary:
+  larryburns / IloveMontgommery! -> LDAP bind (uid=larryburns,ou=people,dc=walnut,dc=local)
+  -> LDAP description on automation leaks old password asdh023incasdahff9
+  -> SMB automation share: user.txt + .ssh/id_rsa + scripts/runScript.sh
+  -> SSH automation with id_rsa
+  -> runScript.sh + .hidden/<md5(username)> -> localjob3
+  -> localjob3 sudo NOPASSWD systemctl restart nfs-kernel-server.service
+  -> /etc/exports writable via ACL (getfacl: user:localjob3:rw-)
+  -> append /root *(rw,sync,no_root_squash,no_subtree_check), restart NFS
+  -> read /root/root.txt and add root authorized_keys via NFS
+  -> root SSH (uid=0) confirmed; artifacts cleaned up.

@@ -1,0 +1,5 @@
+SESSION LOG - Walnut
+Date: Sat Dec 19 02:36:16 PM UTC 2026
+Target: 10.0.29.14 / walnut.local
+Attacker: 10.0.2.3 10.200.146.154 
+Scope: 10.0.29.14 only, all TCP ports

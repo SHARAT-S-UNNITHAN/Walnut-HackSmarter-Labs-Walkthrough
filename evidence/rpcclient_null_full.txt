@@ -1,0 +1,27 @@
+user:[automation] rid:[0x3e8]
+Domain:		WORKGROUP
+Server:		WALNUT
+Comment:	walnut server (Samba, Ubuntu)
+Total Users:	1
+Total Groups:	0
+Total Aliases:	0
+Sequence No:	1797691399
+Force Logoff:	4294967295
+Domain Server State:	0x1
+Server Role:	ROLE_DOMAIN_PDC
+Unknown 3:	0x1
+netname: print$
+	remark:	Printer Drivers
+	path:	C:\var\lib\samba\printers
+	password:	
+	current_users:	0
+netname: automation
+	remark:	automation share
+	path:	C:\home\automation
+	password:	
+	current_users:	0
+netname: IPC$
+	remark:	IPC Service (walnut server (Samba, Ubuntu))
+	path:	C:\tmp
+	password:	
+	current_users:	1

@@ -1,0 +1,9 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+Sat Dec 19 14:47:12 UTC 2026
+total 32
+-rw-rw-r-- 1 automation automation 110 Dec 19 14:46 localjob4-19.12.2026-14h12.11.log
+-rw-rw-r-- 1 automation automation 110 Dec 19 14:46 localjob2-19.12.2026-14h12.11.log
+-rw-rw-r-- 1 automation automation 110 Dec 19 14:46 localjob1-19.12.2026-14h12.10.log
+-rw-rw-r-- 1 automation automation 602 Dec 19 14:45 localjob4-19.12.2026-14h12.45.log
+-rw-rw-r-- 1 automation automation   0 Dec 19 14:45 localjob3-19.12.2026-14h12.44.log
+root         644       1  0 14:28 ?        00:00:00 /usr/sbin/cron -f -P

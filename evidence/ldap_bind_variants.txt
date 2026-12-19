@@ -1,0 +1,9 @@
+larryburns => ldap_bind: Invalid DN syntax (34)
+larryburns@walnut.local => ldap_bind: Invalid DN syntax (34)
+uid=larryburns,ou=people,dc=walnut,dc=local => dn:uid=larryburns,ou=People,dc=walnut,dc=local
+cn=larryburns,ou=people,dc=walnut,dc=local => ldap_bind: Invalid credentials (49)
+uid=larryburns,ou=users,dc=walnut,dc=local => ldap_bind: Invalid credentials (49)
+cn=larryburns,ou=users,dc=walnut,dc=local => ldap_bind: Invalid credentials (49)
+uid=larryburns,dc=walnut,dc=local => ldap_bind: Invalid credentials (49)
+cn=larryburns,dc=walnut,dc=local => ldap_bind: Invalid credentials (49)
+uid=larryburns,ou=Users,dc=walnut,dc=local => ldap_bind: Invalid credentials (49)

@@ -1,0 +1,26 @@
+	User Name   :	automation
+	Full Name   :	
+	Home Drive  :	\\WALNUT\automation
+	Dir Drive   :	
+	Profile Path:	\\WALNUT\automation\profile
+	Logon Script:	
+	Description :	
+	Workstations:	
+	Comment     :	
+	Remote Dial :
+	Logon Time               :	Thu, 01 Jan 1970 05:30:00 IST
+	Logoff Time              :	Wed, 06 Feb 2036 20:36:39 IST
+	Kickoff Time             :	Wed, 06 Feb 2036 20:36:39 IST
+	Password last set Time   :	Fri, 19 Sep 2025 19:24:28 IST
+	Password can change Time :	Fri, 19 Sep 2025 19:24:28 IST
+	Password must change Time:	Thu, 14 Sep 30828 08:18:05 IST
+	unknown_2[0..31]...
+	user_rid :	0x3e8
+	group_rid:	0x201
+	acb_info :	0x00000010
+	fields_present:	0x00ffffff
+	logon_divs:	168
+	bad_password_count:	0x00000000
+	logon_count:	0x00000000
+	padding1[0..7]...
+	logon_hrs[0..21]...

@@ -1,0 +1,48 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+Sat Dec 19 14:46:33 UTC 2026
+total 32
+-rw-rw-r-- 1 automation automation 110 Dec 19 14:46 localjob4-19.12.2026-14h12.11.log
+-rw-rw-r-- 1 automation automation 110 Dec 19 14:46 localjob2-19.12.2026-14h12.11.log
+-rw-rw-r-- 1 automation automation 110 Dec 19 14:46 localjob1-19.12.2026-14h12.10.log
+-rw-rw-r-- 1 automation automation 602 Dec 19 14:45 localjob4-19.12.2026-14h12.45.log
+-rw-rw-r-- 1 automation automation   0 Dec 19 14:45 localjob3-19.12.2026-14h12.44.log
+-rw-rw-r-- 1 automation automation 602 Dec 19 14:45 localjob2-19.12.2026-14h12.44.log
+-rw-rw-r-- 1 automation automation 602 Dec 19 14:45 localjob1-19.12.2026-14h12.44.log
+-rw-rw-r-- 1 automation automation  10 Sep 19  2025 localjob1-19.09.2025-15h09.19.log
+-rw-rw-r-- 1 automation automation   0 Sep 19  2025 localjob3-19.09.2025-14h09.27.log
+-rw-rw-r-- 1 automation automation  10 Sep 19  2025 localjob1-19.09.2025-14h09.21.log
+-rw-rw-r-- 1 automation automation   0 Sep 19  2025 localjob1-19.09.2025-14h09.06.log
+=== uptime ===
+ 14:46:33 up 18 min,  1 user,  load average: 0.06, 0.05, 0.01
+=== find renamed/root-owned files in automation home ===
+2025-09-18 13:12 automation 600 /home/automation/.ssh/id_rsa
+2025-09-18 13:12 automation 644 /home/automation/.ssh/id_rsa.pub
+2025-09-18 13:38 automation 644 /home/automation/.cache/motd.legal-displayed
+2025-09-18 13:38 automation 700 /home/automation/.cache
+2025-09-18 19:20 automation 600 /home/automation/.hidden/4f378611beed879f4f62a43ac18452a9
+2025-09-18 19:21 automation 600 /home/automation/.hidden/af5f60ab1fe78c4a34e37c9cb4cc58b8
+2025-09-18 19:21 automation 600 /home/automation/.hidden/b4d2ab0ea77f3306355ac7b2bcfcd614
+2025-09-18 19:22 automation 600 /home/automation/.hidden/b410af005ed0c033fd5e89720fdf2d57
+2025-09-18 19:22 automation 600 /home/automation/.hidden/b4d2ab0ea77f3306355ac7b2bcfcd614.bak
+2025-09-18 19:22 automation 700 /home/automation/.hidden
+2025-09-18 19:24 automation 600 /home/automation/.lesshst
+2025-09-18 20:28 automation 600 /home/automation/.viminfo
+2025-09-18 20:28 automation 750 /home/automation
+2025-09-18 20:28 automation 775 /home/automation/scripts
+2025-09-18 20:28 automation 777 /home/automation/scripts/runScript.sh
+2025-09-19 13:39 automation 600 /home/automation/.ssh/authorized_keys
+2025-09-19 13:39 automation 700 /home/automation/.ssh
+2025-09-19 14:44 automation 664 /home/automation/scripts/logs/localjob1-19.09.2025-14h09.06.log
+2025-09-19 14:44 automation 664 /home/automation/scripts/logs/localjob1-19.09.2025-14h09.21.log
+2025-09-19 14:46 automation 664 /home/automation/scripts/logs/localjob3-19.09.2025-14h09.27.log
+2025-09-19 15:08 automation 664 /home/automation/scripts/logs/localjob1-19.09.2025-15h09.19.log
+2026-08-30 12:53 automation 600 /home/automation/user.txt
+2026-08-30 13:04 automation 600 /home/automation/.bash_history
+2026-12-19 14:45 automation 664 /home/automation/scripts/logs/localjob1-19.12.2026-14h12.44.log
+2026-12-19 14:45 automation 664 /home/automation/scripts/logs/localjob2-19.12.2026-14h12.44.log
+2026-12-19 14:45 automation 664 /home/automation/scripts/logs/localjob3-19.12.2026-14h12.44.log
+2026-12-19 14:45 automation 664 /home/automation/scripts/logs/localjob4-19.12.2026-14h12.45.log
+2026-12-19 14:46 automation 664 /home/automation/scripts/logs/localjob1-19.12.2026-14h12.10.log
+2026-12-19 14:46 automation 664 /home/automation/scripts/logs/localjob2-19.12.2026-14h12.11.log
+2026-12-19 14:46 automation 664 /home/automation/scripts/logs/localjob4-19.12.2026-14h12.11.log
+2026-12-19 14:46 automation 775 /home/automation/scripts/logs

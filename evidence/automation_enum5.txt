@@ -1,0 +1,122 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+=== sudo version ===
+Sudo version 1.9.15p5
+Sudoers policy plugin version 1.9.15p5
+=== world writable ===
+/home/automation/scripts/runScript.sh
+=== world writable dirs ===
+/var/crash
+/var/tmp
+/tmp
+/tmp/.font-unix
+/tmp/.ICE-unix
+/tmp/.X11-unix
+/tmp/.XIM-unix
+=== ldap config readable ===
+/etc/ldap/ldap.conf
+/etc/ldap/schema/dyngroup.schema
+/etc/ldap/schema/openldap.ldif
+/etc/ldap/schema/dyngroup.ldif
+/etc/ldap/schema/java.schema
+/etc/ldap/schema/dsee.schema
+/etc/ldap/schema/core.ldif
+/etc/ldap/schema/nis.ldif
+/etc/ldap/schema/pmi.schema
+/etc/ldap/schema/msuser.ldif
+/etc/ldap/schema/duaconf.schema
+/etc/ldap/schema/inetorgperson.schema
+/etc/ldap/schema/collective.ldif
+/etc/ldap/schema/collective.schema
+/etc/ldap/schema/core.schema
+/etc/ldap/schema/pmi.ldif
+/etc/ldap/schema/namedobject.ldif
+/etc/ldap/schema/corba.ldif
+/etc/ldap/schema/nis.schema
+/etc/ldap/schema/cosine.ldif
+/etc/ldap/schema/namedobject.schema
+/etc/ldap/schema/duaconf.ldif
+/etc/ldap/schema/misc.ldif
+/etc/ldap/schema/misc.schema
+/etc/ldap/schema/corba.schema
+/etc/ldap/schema/dsee.ldif
+/etc/ldap/schema/java.ldif
+/etc/ldap/schema/cosine.schema
+/etc/ldap/schema/README
+/etc/ldap/schema/msuser.schema
+=== samba config ===
+total 28
+drwxr-xr-x   3 root root 4096 Aug 30 13:03 .
+drwxr-xr-x 102 root root 4096 Aug 30 13:04 ..
+-rw-r--r--   1 root root    8 Apr 22  2025 gdbcommands
+-rw-r--r--   1 root root 9103 Sep 19  2025 smb.conf
+drwxr-xr-x   2 root root 4096 Jul 21  2025 tls
+[global]
+   workgroup = WORKGROUP
+   server string = %h server (Samba, Ubuntu)
+   log file = /var/log/samba/log.%m
+   max log size = 1000
+   logging = file
+   panic action = /usr/share/samba/panic-action %d
+   server role = standalone server
+   obey pam restrictions = yes
+   unix password sync = yes
+   passwd program = /usr/bin/passwd %u
+   passwd chat = *Enter\snew\s*\spassword:* %n\n *Retype\snew\s*\spassword:* %n\n *password\supdated\ssuccessfully* .
+   pam password change = yes
+   map to guest = bad user
+   usershare allow guests = yes
+[printers]
+   comment = All Printers
+   browseable = no
+   path = /var/tmp
+   printable = yes
+   guest ok = no
+   read only = yes
+   create mask = 0700
+[print$]
+   comment = Printer Drivers
+   path = /var/lib/samba/printers
+   browseable = yes
+   read only = yes
+   guest ok = no
+[automation]
+comment = automation share
+path = "/home/automation"
+writeable = yes
+guest ok = no
+valid users = automation
+create mask = 0660
+directory mask = 0755
+force user = automation
+=== root processes again ===
+USER         PID    PPID CMD
+_rpc         464       1 /sbin/rpcbind -f -w
+automat+    1727       1 /usr/lib/systemd/systemd --user
+automat+    1728    1727 (sd-pam)
+automat+    1758    1722 sshd: automation@notty
+message+     509       1 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+openldap     691       1 /usr/sbin/slapd -h ldap:/// ldapi:/// -g openldap -u openldap -F /etc/ldap/slapd.d
+polkitd      601       1 /usr/lib/polkit-1/polkitd --no-debug
+root           1       0 /sbin/init
+root         285       1 /usr/lib/systemd/systemd-journald
+root         339       1 /sbin/multipathd -d -s
+root         359       1 /usr/lib/systemd/systemd-udevd
+root         496       1 /usr/sbin/blkmapd
+root         499       1 /usr/sbin/nfsdcld
+root         513       1 /usr/sbin/fsidd
+root         527       1 /usr/lib/systemd/systemd-logind
+root         560       1 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         641       1 /usr/sbin/rpc.idmapd
+root         644       1 /usr/sbin/cron -f -P
+root         646       1 /usr/sbin/rpc.mountd
+root         668       1 /sbin/agetty -o -p -- \u --keep-baud 115200,57600,38400,9600 - vt220
+root         677       1 /sbin/agetty -o -p -- \u --noclear - linux
+root         688       1 /usr/sbin/nmbd --foreground --no-process-group
+root         701       1 /usr/sbin/smbd --foreground --no-process-group
+root         705     701 smbd: notifyd .
+root         706     701 smbd: cleanupd 
+statd        651       1 /usr/sbin/rpc.statd
+syslog       550       1 /usr/sbin/rsyslogd -n -iNONE
+systemd+     457       1 /usr/lib/systemd/systemd-networkd
+systemd+     468       1 /usr/lib/systemd/systemd-resolved
+systemd+     471       1 /usr/lib/systemd/systemd-timesyncd

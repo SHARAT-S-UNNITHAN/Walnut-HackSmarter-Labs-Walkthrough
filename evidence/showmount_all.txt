@@ -1,0 +1,1 @@
+showmount: only one of -a, -d or -e is allowed

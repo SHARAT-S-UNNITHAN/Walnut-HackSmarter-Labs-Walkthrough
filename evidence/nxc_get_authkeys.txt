@@ -1,0 +1,3 @@
+NFS                      10.0.29.14      48693  10.0.29.14       [*] Supported NFS versions: (3, 4) (root escape:True)
+NFS                      10.0.29.14      48693  10.0.29.14       [*] Downloading /root/.ssh/authorized_keys to root_authorized_keys.orig
+NFS                      10.0.29.14      48693  10.0.29.14       File successfully downloaded from /root/.ssh/authorized_keys to root_authorized_keys.orig

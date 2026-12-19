@@ -1,0 +1,17 @@
+Warning: Permanently added '10.0.29.14' (ED25519) to the list of known hosts.
+uid=0(root) gid=0(root) groups=0(root)
+walnut.local
+root
+f42a447b64f431b99d7fe59f65f71bc7
+total 52
+drwx------  5 root root  4096 Aug 30 12:53 .
+drwxr-xr-x 24 root root  4096 Sep 18  2025 ..
+-rw-------  1 root root   130 Aug 30 13:04 .bash_history
+-rw-r--r--  1 root root  3106 Apr 22  2024 .bashrc
+drwx------  3 root root  4096 Sep 18  2025 .cache
+-rw-------  1 root root    20 Sep 19  2025 .lesshst
+drwxr-xr-x  3 root root  4096 Sep 18  2025 .local
+-rw-r--r--  1 root root   161 Apr 22  2024 .profile
+drwx------  2 root root  4096 Sep 18  2025 .ssh
+-rw-------  1 root root 10950 Sep 19  2025 .viminfo
+-rw-------  1 root root    33 Aug 30 12:53 root.txt

