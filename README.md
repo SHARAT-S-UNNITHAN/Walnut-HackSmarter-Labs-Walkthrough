@@ -46,14 +46,14 @@
 
 ```mermaid
 flowchart LR
-    A[larryburns<br/>assumed-breach creds] -->|LDAP bind uid=...| B[LDAP dump]
-    B -->|description leak| C[automation old password]
-    C -->|SMB auth| D[automation share]
-    D -->|user.txt + id_rsa| E[SSH as automation]
-    E -->|runScript.sh + .hidden md5| F[localjob3 pivot]
-    F -->|sudo NOPASSWD + ACL| G[/etc/exports writable]
-    G -->|add no_root_squash| H[NFS /root export]
-    H -->|read + authorized_keys| I[ROOT]
+    A["larryburns<br/>assumed-breach creds"] -->|"LDAP bind uid=..."| B["LDAP dump"]
+    B -->|"description leak"| C["automation old password"]
+    C -->|"SMB auth"| D["automation share"]
+    D -->|"user.txt + id_rsa"| E["SSH as automation"]
+    E -->|"runScript.sh + .hidden md5"| F["localjob3 pivot"]
+    F -->|"sudo NOPASSWD + ACL"| G["/etc/exports writable"]
+    G -->|"add no_root_squash"| H["NFS /root export"]
+    H -->|"read + authorized_keys"| I["ROOT"]
 ```
 
 ```text
